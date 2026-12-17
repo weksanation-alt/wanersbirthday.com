@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Wanner! 🎂</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#fff;background:radial-gradient(circle at top,#704080 0,#30203f 48%,#120e20 100%);display:grid;place-items:center;overflow-x:hidden;padding:24px}
+.sparkles{position:fixed;inset:0;pointer-events:none;opacity:.45;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:48px 48px;animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.18}to{opacity:.6}}
+.card{position:relative;width:min(720px,100%);padding:clamp(28px,6vw,58px);text-align:center;border:1px solid #f2c8ff77;border-radius:30px;background:#ffffff13;box-shadow:0 24px 90px #0008;backdrop-filter:blur(12px)}
+.crown{font-size:44px}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;color:#f4d2ff;font:600 12px Arial,sans-serif}
+h1{font-size:clamp(44px,10vw,78px);line-height:1;margin:18px 0;color:#ffe5ae;text-shadow:0 4px 28px #ffb8e655}
+.subtitle{font:16px Arial,sans-serif;color:#f7eafa;line-height:1.7}
+.divider{width:100px;height:2px;margin:27px auto;background:linear-gradient(90deg,transparent,#ffd58a,transparent)}
+.message{font-size:clamp(17px,3.5vw,21px);line-height:1.85;color:#fff8ff;text-align:center}
+.message p{margin:0 0 17px}
+.button{margin-top:18px;border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(135deg,#ffd58a,#f4a9d7);color:#321b37;font-weight:700;font-size:15px;cursor:pointer;box-shadow:0 8px 25px #0004}
+.surprise{display:none;margin-top:24px;color:#ffe4a8;font-size:21px;line-height:1.7;animation:pop .5s ease}
+@keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.signature{margin-top:34px;color:#ffe4bd;font-size:23px;font-style:italic}
+.footer{margin-top:9px;font:12px Arial,sans-serif;color:#dfcbe8;letter-spacing:1px}
+.heart{position:fixed;bottom:-30px;animation:float 9s linear infinite;opacity:.8;pointer-events:none}
+@keyframes float{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+
+.gift-wrap{margin:30px auto 8px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.gift-box{position:relative;width:118px;height:105px;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 10px 12px #0005);transition:transform .2s}
+.gift-box:hover{transform:translateY(-4px) scale(1.04)}
+.gift-base{position:absolute;left:9px;bottom:0;width:100px;height:67px;background:linear-gradient(135deg,#e85c9b,#a82e72);border-radius:5px 5px 12px 12px}
+.gift-lid{position:absolute;left:2px;top:24px;width:114px;height:22px;background:linear-gradient(135deg,#ff9bc5,#d94d91);border-radius:5px;z-index:2;transform-origin:left center;transition:transform .7s ease}
+.gift-ribbon-v{position:absolute;left:51px;bottom:0;width:16px;height:91px;background:#ffe4a8;z-index:3}
+.gift-ribbon-h{position:absolute;left:9px;bottom:49px;width:100px;height:13px;background:#ffe4a8;z-index:4}
+.gift-bow{position:absolute;left:43px;top:4px;width:32px;height:22px;border:7px solid #ffe4a8;border-radius:50% 50% 10% 50%;transform:rotate(25deg);z-index:5}
+.gift-bow:after{content:"";position:absolute;width:32px;height:22px;border:7px solid #ffe4a8;border-radius:50% 50% 50% 10%;left:8px;top:-7px;transform:rotate(95deg)}
+.gift-box.open .gift-lid{transform:translate(-13px,-42px) rotate(-24deg)}
+.gift-box.open .gift-bow{transform:translate(-8px,-35px) rotate(-20deg);opacity:0}
+.gift-hint{font:13px Arial,sans-serif;color:#f6dff8}
+.flower-reveal{display:none;margin:10px auto 0;animation:pop .7s ease}
+.flower-reveal.show{display:block}
+.flower-art{font-size:76px;line-height:1.2;filter:drop-shadow(0 5px 12px #0004)}
+.flower-caption{margin-top:8px;color:#ffe4a8;font-size:19px;line-height:1.5}
+
+</style>
+</head>
+<body>
+<div class="sparkles"></div>
+<main class="card">
+  <div class="crown">👑🌷</div>
+  <div class="eyebrow">A little celebration for someone special</div>
+  <h1>Wanner</h1>
+  <div class="subtitle">Today, the world gets to celebrate you. ✨</div>
+  <div class="divider"></div>
+  <section class="message">
+    <p>Happy Birthday, beautiful Wanner! 🎂💗</p>
+    <p>I hope your special day is as lovely, bright and wonderful as you are. May it be filled with genuine smiles, sweet surprises, happy moments and the people who make you feel appreciated.</p>
+    <p>You deserve all the beautiful things life has to offer: endless reasons to laugh, courage for every new chapter, peace in your heart and dreams that keep turning into reality. Never forget how valuable and special you are.</p>
+    <p>Keep being your lovely self. Keep shining in your own way, keep that beautiful smile close, and never let the world dim the light that makes you uniquely you.</p>
+    <p>May this new year of your life bring you wonderful memories, exciting opportunities, answered prayers and more happiness than you can count. I hope you feel celebrated today and every day. 🌸</p>
+    <p>Enjoy every moment, birthday girl. You deserve to be spoiled with kindness, laughter and a whole lot of love today! 🥳💕</p>
+  </section>
+
+  <div class="gift-wrap">
+    <button class="gift-box" id="giftBox" aria-label="Open your birthday present" onclick="openGift()">
+      <span class="gift-lid"></span><span class="gift-base"></span>
+      <span class="gift-ribbon-v"></span><span class="gift-ribbon-h"></span><span class="gift-bow"></span>
+    </button>
+    <div class="gift-hint">Tap the present to open it 🎁</div>
+    <div class="flower-reveal" id="flowerReveal">
+      <div class="flower-art">💐🌷🌹</div>
+      <div class="flower-caption">A little bouquet for you, Wanner. May your day bloom with happiness. 🌸</div>
+    </div>
+  </div>
+
+  <button class="button" onclick="document.getElementById('surprise').style.display='block';this.textContent='One more little wish 💗'">Open your little surprise 💌</button>
+  <div class="surprise" id="surprise">One last thing, Wanner: may you always have a reason to smile, someone to cheer you on, and the confidence to chase every beautiful thing you dream of. Stay amazing. Happy Birthday once again! 💖🌷✨</div>
+  <div class="divider"></div>
+  <div class="signature">With sweet wishes,</div>
+  <div class="signature" style="margin-top:8px;font-size:30px;font-weight:bold">By Roadsman ❤️</div>
+  <div class="footer">Made especially for Wanner ♡</div>
+</main>
+<script>
+for(let i=0;i<22;i++){let h=document.createElement('div');h.className='heart';h.textContent=['♡','✦','♥','🌸'][i%4];h.style.left=(Math.random()*100)+'%';h.style.animationDelay=(Math.random()*9)+'s';h.style.fontSize=(14+Math.random()*20)+'px';document.body.appendChild(h)}
+
+function openGift(){
+  document.getElementById('giftBox').classList.add('open');
+  document.getElementById('flowerReveal').classList.add('show');
+  document.querySelector('.gift-hint').textContent='A little bouquet, just for you 💗';
+}
+
+</script>
+</body>
+</html>
